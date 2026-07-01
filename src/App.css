@@ -11,6 +11,9 @@
 
 body {
   background: #050505;
-  
   min-height: 100vh;
+}
+
+main {
+  padding-top: 80px;
 }

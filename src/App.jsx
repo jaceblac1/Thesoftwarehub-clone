@@ -6,7 +6,10 @@ function App() {
   return (
     <>
       <Navbar />
-      <Mission />
+
+      <main>
+        <Mission />
+      </main>
     </>
   );
 }

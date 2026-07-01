@@ -3,11 +3,11 @@
 }
 
 .mission {
-  min-height: 100vh;
+  min-height: calc(100vh - 80px);
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 8rem 1.5rem 5rem;
+  padding: 128px 0px 96px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
@@ -50,4 +50,25 @@
   line-height: 1.6;
   letter-spacing: 0.5px;
   
+}
+
+@media (max-width: 768px) {
+  .mission {
+    padding: 64px 0px 48px;
+  }
+
+  .mission-content {
+    max-width: 100%;
+  }
+
+  .mission-title {
+    font-size: 48px;
+  }
+
+  .mission-description {
+    margin: 0px 20px;
+    font-size: 18px;
+    max-width: 95%;
+    margin: 0 auto;
+  }
 }
