@@ -1,5 +1,6 @@
 import Navbar from './Components/Navbar/Navbar';
 import Mission from './Components/Mission/Mission';
+import Build from './Components/Build/Build';
 import './App.css'
 
 function App() {
@@ -9,6 +10,7 @@ function App() {
 
       <main>
         <Mission />
+        <Build />
       </main>
     </>
   );
