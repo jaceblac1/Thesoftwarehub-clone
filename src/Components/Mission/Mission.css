@@ -1,0 +1,53 @@
+* {
+  box-sizing: border-box;
+}
+
+.mission {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 8rem 1.5rem 5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.mission-content {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+}
+
+.mission-tag {
+  color: #a1a1a1;
+  background: black;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  margin: 0px 0px 32px;
+  padding: 4px 12px;
+  font-size: 12px;
+  display: inline-block;
+  border-radius: 999px;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.mission-title {
+  color: #ededed;
+  font-size: 72px;
+  margin: 0px 0px 32px;
+  line-height: 1.05;
+  font-family: "Plus Jakarta sans", sans-serif;
+  font-weight: bold;
+}
+
+.mission-subtitle {
+  color: #a1a1a1;
+}
+
+.mission-description {
+  color: #a1a1a1;
+  margin: 0px 80px;
+  font-size: 20px;
+  line-height: 1.6;
+  letter-spacing: 0.5px;
+  
+}

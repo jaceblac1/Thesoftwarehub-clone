@@ -2,6 +2,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: "Plus Jakarta Sans", sans-serif;
 }
 
 #root {
@@ -9,7 +10,7 @@
 }
 
 body {
-  background: black;
-  font-family: Arial, sans-serif;
+  background: #050505;
+  
   min-height: 100vh;
 }
